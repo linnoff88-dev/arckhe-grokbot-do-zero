@@ -4,7 +4,7 @@
 
 Curso grátis em 11 aulas, no formato ARCKHÉ AI Learning v7.3. Você monta, peça por peça, uma equipe de bots no Grok Bot: o bot principal com o manual do seu negócio e as suas regras, apps conectados sem entregar senha, rotinas que chegam sozinhas, skills, especialistas, um grupo de bots, a pasta cérebro e a revisão do mês.
 
-- Curso: https://linnoff88-dev.github.io/arckhe-grokbot-do-zero/ (também em [inglês](https://linnoff88-dev.github.io/arckhe-grokbot-do-zero/en/) e [espanhol](https://linnoff88-dev.github.io/arckhe-grokbot-do-zero/es/))
+- Curso: https://linnoff88-dev.github.io/arckhe-grokbot-do-zero/guia/ (também em [inglês](https://linnoff88-dev.github.io/arckhe-grokbot-do-zero/en/) e [espanhol](https://linnoff88-dev.github.io/arckhe-grokbot-do-zero/es/))
 - Kit (os textos para colar no bot, uma tag por aula): https://github.com/linnoff88-dev/arckhe-grokbot-do-zero-kit
 - Kit irmão, para quem usa mais de um agente: [Cérebro com portaria](https://linnoff88-dev.github.io/arckhe-grokbot-do-zero/guia/)
 
